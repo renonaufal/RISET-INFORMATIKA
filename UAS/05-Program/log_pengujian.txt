@@ -1,0 +1,32 @@
+Data: 7043 pelanggan, 19 fitur (16 kategorikal), churn 26.5%
+Latih 5634 | Uji 1409 (churn uji 374)
+
+Validasi silang 5-lipatan (rata-rata ± SD):
+  Accuracy   0.762 ± 0.016
+  Precision  0.536 ± 0.023
+  Recall     0.777 ± 0.019
+  F1-score   0.634 ± 0.018
+  ROC-AUC    0.846 ± 0.013
+
+Hasil pada data uji (ambang 0,5):
+                     Accuracy  Precision  Recall  F1-score  ROC-AUC
+Dengan class weight     0.764      0.539   0.757     0.630    0.843
+Tanpa class weight      0.807      0.675   0.527     0.592    0.842
+
+Matriks konfusi (dengan class weight)  [[TN FP] [FN TP]]:
+[[793 242]
+ [ 91 283]]
+
+10 faktor teratas menurut rata-rata |SHAP|:
+Contract            0.656
+tenure              0.441
+InternetService     0.414
+OnlineSecurity      0.326
+MonthlyCharges      0.221
+TotalCharges        0.212
+TechSupport         0.191
+PaymentMethod       0.184
+PaperlessBilling    0.132
+MultipleLines       0.102
+
+Gambar dan tabel disimpan di folder 'hasil/'.
