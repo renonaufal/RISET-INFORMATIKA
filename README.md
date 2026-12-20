@@ -76,9 +76,3 @@ Penelitian ini mengisi *research gap* di atas dengan menghubungkan secara langsu
    * **Confusion Matrix**: Matriks acuan penentu TP, FP, TN, dan FN[cite: 3].
 
 ---
-
-## 📂 Struktur Repositori
-
-```text
-├── PROPOSAL PENELITIAN.pdf   # Dokumen proposal penelitian lengkap (Bab I - Bab III)
-└── README.md                 # Rincian ringkasan repositori & proposal penelitian
